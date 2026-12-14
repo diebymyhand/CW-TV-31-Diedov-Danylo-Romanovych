@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.cw_thermalpowerstation.simulator.engine.CcgtSimulatorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-13T01:06:12.251Z" hostname="BLYASHANKA" time="0.176">
+  <properties/>
+  <testcase name="trip publishes an immediate distinct event even during a telemetry gap" classname="com.example.cw_thermalpowerstation.simulator.engine.CcgtSimulatorTest" time="0.144"/>
+  <testcase name="four injected deviations create critical alarms and missing telemetry preserves them" classname="com.example.cw_thermalpowerstation.simulator.engine.CcgtSimulatorTest" time="0.01"/>
+  <testcase name="seed reproduces complete ordered archival stream and snapshots" classname="com.example.cw_thermalpowerstation.simulator.engine.CcgtSimulatorTest" time="0.021"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

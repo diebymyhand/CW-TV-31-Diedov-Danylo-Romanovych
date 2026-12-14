@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.cw_thermalpowerstation.simulator.engine.DispatchTransitionsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-13T01:06:12.430Z" hostname="BLYASHANKA" time="0.006">
+  <properties/>
+  <testcase name="scenario trip and reset produce a versioned TRIPPED then STOPPED sequence" classname="com.example.cw_thermalpowerstation.simulator.engine.DispatchTransitionsTest" time="0.004"/>
+  <testcase name="stop unloads starting or loaded units and reset clears only a trip" classname="com.example.cw_thermalpowerstation.simulator.engine.DispatchTransitionsTest" time="0.002"/>
+  <testcase name="load change is limited to on-load operation" classname="com.example.cw_thermalpowerstation.simulator.engine.DispatchTransitionsTest" time="0.0"/>
+  <testcase name="start accepts only a stopped unit and the 12 to 100 percent load range" classname="com.example.cw_thermalpowerstation.simulator.engine.DispatchTransitionsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

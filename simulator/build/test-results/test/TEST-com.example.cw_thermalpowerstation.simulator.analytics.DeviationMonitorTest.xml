@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.cw_thermalpowerstation.simulator.analytics.DeviationMonitorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-13T01:06:12.207Z" hostname="BLYASHANKA" time="0.04">
+  <properties/>
+  <testcase name="quality ages from measurement time while severity remains active" classname="com.example.cw_thermalpowerstation.simulator.analytics.DeviationMonitorTest" time="0.014"/>
+  <testcase name="daily NOx profile requires a complete daily aggregate" classname="com.example.cw_thermalpowerstation.simulator.analytics.DeviationMonitorTest" time="0.004"/>
+  <testcase name="thresholds are inclusive and transitions use dwell and hysteresis" classname="com.example.cw_thermalpowerstation.simulator.analytics.DeviationMonitorTest" time="0.0"/>
+  <testcase name="acknowledgment is independent of alarm activity" classname="com.example.cw_thermalpowerstation.simulator.analytics.DeviationMonitorTest" time="0.012"/>
+  <testcase name="invalid samples and duplicates cannot normalize an active alarm" classname="com.example.cw_thermalpowerstation.simulator.analytics.DeviationMonitorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
